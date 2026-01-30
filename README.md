@@ -1,4 +1,4 @@
-# Priv-Esc-python-cap_setuid
+# Priv Esc python cap_setuid
 - /usr/bin/python3.10 cap_setuid=ep
 - /usr/bin/python3.10
 - import os
